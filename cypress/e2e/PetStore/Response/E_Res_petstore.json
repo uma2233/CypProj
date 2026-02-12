@@ -1,0 +1,22 @@
+{
+    "TC002":
+    {
+"status":200,
+"response":{
+    "id": 9223372036854775807,
+    "category": {
+        "id": 0,
+        "name": "string"
+    },
+    "name": "Fiyona1",
+    "photoUrls": [
+        "string"
+    ],
+    "tags": [
+        {
+            "id": 0,
+            "name": "string"
+        }
+    ],
+    "status": "available"
+}}}

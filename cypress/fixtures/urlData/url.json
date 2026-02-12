@@ -1,0 +1,15 @@
+{
+  "environment": {
+    "model": {
+      "url": "https://jsonplaceholder.typicode.com/posts/1"
+    },
+    "modelGoRest": {
+      "url": "https://dotesthere.com/api/users?page=1&limit=10"
+    },
+    "modelPEtStore": {
+      "url": "https://petstore.swagger.io/v2/pet"
+    },
+     "modelPEtStoreGet": {
+      "url": "https://petstore.swagger.io/v2"
+    }
+  }}
